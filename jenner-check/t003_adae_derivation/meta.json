@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_adae_derivation",
+  "source_file": "prod/adam/ADAE.sas",
+  "source_blob_sha": "7f12fd34e8b4ab4679bc5ac3ef0f35b6df3f2202",
+  "source_commit": "0fb3ddd5cd568ec42c245f1820e1ebced86c5333",
+  "notes": "ADAE.sas merges ADaM.ADSL with SDTM.AE, buckets AESTDY into VISITNUM (1-12 -> 3, 13-160 -> 4, >=162 -> 12) via the script's own conditional logic, PROC SORTs, then merges with SDTM.EX by USUBJID/VISITNUM. domino.sas's bootstrap was replaced with plain WORK libnames and a small mock SDTM.DM/SDTM.AE/SDTM.EX exercising all three visitnum buckets (aestdy=5,40,180). One adaptation: added a PROC SORT on sdtm.ex before the final BY-group merge, matching the sort SAS requires for a MERGE...BY (the original script's EX input is presumably pre-sorted by the platform's data pipeline). Trailing PROC PRINT added for a visible listing."
+}

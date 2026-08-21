@@ -1,0 +1,11 @@
+
+  Obs      usubjid                actarm  sex  age
+    1  CDISC01-701  Placebo               M     62
+    2  CDISC01-702  Placebo               F     55
+    3  CDISC01-703  Xanomeline Low Dose   F     71
+    4  CDISC01-704  Xanomeline Low Dose   M     68
+    5  CDISC01-705  Xanomeline High Dose  F     64
+    6  CDISC01-706  Xanomeline High Dose  M     77
+    7  CDISC01-707  Placebo               F     59
+    8  CDISC01-708  Xanomeline High Dose  M     73
+

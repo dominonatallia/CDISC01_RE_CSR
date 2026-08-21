@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_t_pop",
+  "source_file": "prod/tfl/t_pop.sas",
+  "source_blob_sha": "0777c357556bb4e70d66138a289c95e65c61ff05",
+  "source_commit": "0fb3ddd5cd568ec42c245f1820e1ebced86c5333",
+  "notes": "t_pop.sas builds the Summary of Populations table: buckets ADSL subjects into 6 age groups via the script's own %age_data macro loop, computes per-arm/per-age-group counts and percentages with PROC SQL, PROC TRANSPOSEs twice, and renders with PROC REPORT + ODS PDF using the repo's own newstyle template. domino.sas's bootstrap was replaced with plain WORK libnames, 8 rows of mock ADaM.ADSL spanning all 6 age buckets, and a mock METADATA.T_POP row (DisplayName/DisplayTitle/Title1/Footer1-3) for the repo's own share/macros/tfl_metadata.sas macro, which is inlined here (identical body) since %include of a repo-relative path isn't resolvable outside the platform. __prog_name is set directly (normally derived by domino.sas from the running program's path). ODS PDF destination changed from the hardcoded /mnt/artifacts/results/ path to a relative one, and the PROC REPORT OUT= target changed from the TFL libname to a WORK dataset. All table-building logic (age bucketing, %age_data loop, transposes, PROC REPORT column/footnote structure) is unchanged. Trailing PROC PRINT added on the reported dataset for a visible listing."
+}

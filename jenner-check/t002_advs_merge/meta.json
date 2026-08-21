@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_advs_merge",
+  "source_file": "prod/adam/ADVS.sas",
+  "source_blob_sha": "52884f891bd876350c27ead9e660a064490d6a69",
+  "source_commit": "0fb3ddd5cd568ec42c245f1820e1ebced86c5333",
+  "notes": "ADVS.sas merges ADaM.ADSL with SDTM.VS by USUBJID, keeping only subjects with a VS record. domino.sas's bootstrap was replaced with plain WORK libnames plus a mock SDTM.DM (4 subjects) and a mock SDTM.VS (SYSBP/DIABP/PULSE readings per subject, the same vital signs the downstream t_vscat.sas categorizes). Script logic is unchanged; a trailing PROC PRINT was added for a visible listing."
+}

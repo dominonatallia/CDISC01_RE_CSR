@@ -1,0 +1,15 @@
+
+  Obs      usubjid                actarm  sex  age  vstestcd                    vstest  visitnum  vsstresn
+    1  CDISC01-701  Placebo               M     62  SYSBP     Systolic Blood Pressure          3       128
+    2  CDISC01-701  Placebo               M     62  DIABP     Diastolic Blood Pressure         3        82
+    3  CDISC01-701  Placebo               M     62  PULSE     Pulse Rate                       3        74
+    4  CDISC01-702  Placebo               F     55  SYSBP     Systolic Blood Pressure          3       145
+    5  CDISC01-702  Placebo               F     55  DIABP     Diastolic Blood Pressure         3        95
+    6  CDISC01-702  Placebo               F     55  PULSE     Pulse Rate                       3        88
+    7  CDISC01-703  Xanomeline Low Dose   F     71  SYSBP     Systolic Blood Pressure          3       118
+    8  CDISC01-703  Xanomeline Low Dose   F     71  DIABP     Diastolic Blood Pressure         3        76
+    9  CDISC01-703  Xanomeline Low Dose   F     71  PULSE     Pulse Rate                       3        66
+   10  CDISC01-704  Xanomeline High Dose  F     64  SYSBP     Systolic Blood Pressure          3       132
+   11  CDISC01-704  Xanomeline High Dose  F     64  DIABP     Diastolic Blood Pressure         3        84
+   12  CDISC01-704  Xanomeline High Dose  F     64  PULSE     Pulse Rate                       3        70
+
