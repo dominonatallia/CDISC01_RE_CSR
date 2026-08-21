@@ -1,0 +1,33 @@
+                                         Domino Page ^{thispage} of ^{lastpage}
+                                                        CDISC01
+                                                 Summary of Populations
+                                                All Randomized Subjects
+
+                                                               Placebo                           Xanomeline Low Dose               Xanomeline High Dose
+Age Group                                           Statistic   (N=3)                             (N=2)                             (N=3)
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                                                                                                                                                                   
+Less than 60 years old                              n (%)      1 (33.3)                          0                                 0                               
+60 years old <= age < 65 years old                  n (%)      1 (33.3)                          0                                 1 (33.3)                        
+65 years old <= age < 70 years old                  n (%)      0                                 1 (50.0)                          1 (33.3)                        
+70 years old <= age < 75 years old                  n (%)      0                                 1 (50.0)                          0                               
+75 years old <= age < 80 years old                  n (%)      0                                 0                                 1 (33.3)                        
+80 years and older                                  n (%)      1 (33.3)                          0                                 0
+
+                        Note: Percentages are based on the number of subjects in each age group.
+                                                      Source: ADSL
+                                         Domino Page ^{thispage} of ^{lastpage}
+                                                        CDISC01
+                                                 Summary of Populations
+                                                All Randomized Subjects
+
+
+  Obs  order1                          *Age_Group  *Statistic  Placebo*_(N=3)  Xanomeline_Low_Dose*_(N=2)  Xanomeline_High_Dose*_(N=3)  _BREAK_
+    1       1                                                                                                                                 .
+    2       2  Less than 60 years old              n (%)       1 (33.3)        0                           0                                  .
+    3       3  60 years old <= age < 65 years old  n (%)       1 (33.3)        0                           1 (33.3)                           .
+    4       4  65 years old <= age < 70 years old  n (%)       0               1 (50.0)                    1 (33.3)                           .
+    5       5  70 years old <= age < 75 years old  n (%)       0               1 (50.0)                    0                                  .
+    6       6  75 years old <= age < 80 years old  n (%)       0               0                           1 (33.3)                           .
+    7       7  80 years and older                  n (%)       1 (33.3)        0                           0                                  .
+

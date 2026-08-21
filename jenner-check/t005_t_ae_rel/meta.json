@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_t_ae_rel",
+  "source_file": "prod/tfl/t_ae_rel.sas",
+  "source_blob_sha": "79365df1d06c07b9739ce10ab3e6a2247151ddf3",
+  "source_commit": "0fb3ddd5cd568ec42c245f1820e1ebced86c5333",
+  "notes": "t_ae_rel.sas builds the Treatment Emergent Adverse Events table by relatedness: categorizes AEREL into Related/Not Related, uses the script's own %ne_freq macro (built on dynamic PROC SQL with GROUP BY built from macro-variable lists) to compute patient/event counts at several levels of SOC/PT/relatedness granularity, PROC RANKs SOC and PT by frequency, joins the ranks back with PROC SQL, and PROC TRANSPOSEs twice before rendering with PROC REPORT + ODS PDF. domino.sas's bootstrap was replaced with plain WORK libnames, a small mock ADaM.ADSL/ADaM.ADAE (AEREL/AESOC/AEDECOD spanning POSSIBLE/PROBABLE/DEFINITE/UNRELATED and two SOCs), and a mock METADATA.T_AE_REL row for the repo's own tfl_metadata macro (inlined, identical body, for the same %include-portability reason as t004). __prog_name is set directly. ODS PDF destination changed to a relative path and the PROC REPORT OUT= target changed from the TFL libname to a WORK dataset. All AE-counting/ranking/table logic (%ne_freq, PROC RANK, the SOC/PT ordering joins) is unchanged. Trailing PROC PRINT added for a visible listing."
+}

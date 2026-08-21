@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_t_vscat",
+  "source_file": "prod/tfl/t_vscat.sas",
+  "source_blob_sha": "6f2d5baf3a27b6ba089f25e0543ebc9ba065b63c",
+  "source_commit": "0fb3ddd5cd568ec42c245f1820e1ebced86c5333",
+  "notes": "t_vscat.sas builds the Categorical Summary of vital-signs table: flags post-baseline SYSBP/DIABP/PULSE readings against clinical high/low thresholds (e.g. SYSBP <90 or >140) via the script's own conditional logic, then uses three of the repo's own macros (%results, %concatenate_results, %transpose_datasets) looped per vital-sign parameter to build per-arm n/percent/event counts, stacks the three parameter results together, and renders with PROC REPORT + ODS PDF. domino.sas's bootstrap was replaced with plain WORK libnames, a mock ADaM.ADVS (4 subjects x 3 vital signs spanning normal/high/low threshold outcomes) and a mock METADATA.T_VSCAT row for the repo's own tfl_metadata macro (inlined, identical body). __prog_name is set directly. ODS PDF destination changed to a relative path and the PROC REPORT OUT= target changed from the TFL libname to a WORK dataset. All threshold logic and the three per-parameter macros are unchanged. Trailing PROC PRINT added for a visible listing."
+}

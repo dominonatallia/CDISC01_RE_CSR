@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_adsl_derivation",
+  "source_file": "prod/adam/ADSL.sas",
+  "source_blob_sha": "6d1cac4dec4cbd1b7c93bd060be82b0f1eee6914",
+  "source_commit": "0fb3ddd5cd568ec42c245f1820e1ebced86c5333",
+  "notes": "ADSL.sas derives ADaM.ADSL as a straight passthrough of SDTM.DM (data adam.adsl; set sdtm.dm;). domino.sas's Domino-platform bootstrap (env-var-driven libnames to /mnt/data etc) was replaced with plain WORK libnames and 8 rows of mock SDTM.DM (usubjid/actarm/age/sex) using the study's own Placebo/Xanomeline Low Dose/Xanomeline High Dose arm convention. A trailing PROC PRINT was added so the run produces a visible listing; script logic is otherwise unchanged."
+}

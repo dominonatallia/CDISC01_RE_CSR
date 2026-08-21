@@ -1,0 +1,6 @@
+
+  Obs      usubjid                actarm  aestdy  visitnum  exdose
+    1  CDISC01-701  Placebo                    5         3      54
+    2  CDISC01-702  Xanomeline Low Dose       40         4      81
+    3  CDISC01-703  Xanomeline High Dose     180        12      81
+
